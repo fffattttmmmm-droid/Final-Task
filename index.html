@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>صفحتي البحثية - فاطمة</title>
+<style>
+body { margin: 0; font-family: Tahoma; background: #fdf6f0; color: #333; line-height: 1.8; text-align: center; }
+header { background: #8e44ad; color: white; padding: 25px 15px; }
+header h1 { margin: 0; font-size: 26px; }
+main { max-width: 600px; margin: 20px auto; padding: 0 15px; }
+.card { background: white; border-radius: 15px; padding: 18px; margin-bottom: 15px; box-shadow: 0 3px 10px rgba(0,0,0,0.08); }
+.card h2 { color: #8e44ad; margin: 0 0 10px; font-size: 20px; }
+table { width: 100%; border-collapse: collapse; }
+table th, table td { border: 1px solid #ddd; padding: 8px; }
+table th { background: #8e44ad; color: white; }
+img { width: 100%; border-radius: 12px; margin-top: 10px; }
+button { border: none; padding: 11px 18px; border-radius: 25px; font-size: 15px; margin: 5px; cursor: pointer; background: #8e44ad; color: white; font-family: inherit; }
+button:nth-child(2) { background: #e67e22; }
+button:nth-child(3) { background: #2ecc71; }
+#welcomeMsg { font-weight: bold; color: #8e44ad; min-height: 25px; }
+</style>
+</head>
+<body>
+<header>
+<h1>أهلاً بيكم في صفحتي ❤️</h1>
+<p>إعداد الطالبة: فاطمة | Final Task</p>
+</header>
+<main>
+<div class="card">
+<h2>📚 عن الصفحة</h2>
+<p>صفحة بحثية بتنسيق CSS وتفاعل بـ JavaScript.</p>
+</div>
+<div class="card">
+<h2>💡 أهم النقاط</h2>
+<table>
+<tr><th>العنصر</th><th>وظيفته</th></tr>
+<tr><td>HTML</td><td>المحتوى</td></tr>
+<tr><td>CSS</td><td>الشكل والألوان</td></tr>
+<tr><td>JavaScript</td><td>التفاعل</td></tr>
+</table>
+<img src="https://images.unsplash.com/photo-1457369804613-52c61a468e7d?w=800&q=80" alt="كتب">
+</div>
+<div class="card" id="extraSection">
+<h2>✨ قسم إضافي</h2>
+<p>ممكن تخفيه أو تظهريه بالزرار.</p>
+</div>
+<div class="card">
+<h2>🎉 جربي</h2>
+<button onclick="sayHello()">ترحيب</button>
+<button onclick="changeColor()">لون الخلفية</button>
+<button onclick="toggleSection()">إخفاء / إظهار</button>
+<p id="welcomeMsg"></p>
+</div>
+</main>
+<script>
+function sayHello() {
+  document.getElementById("welcomeMsg").innerText = "أهلاً بيكي يا فاطمة ❤️";
+  alert("أهلاً بيكي يا فاطمة ❤️");
+}
+function changeColor() {
+  const colors = ["#fdf6f0", "#e8f8f5", "#fef9e7", "#fdedec"];
+  document.body.style.background = colors[Math.floor(Math.random() * colors.length)];
+}
+function toggleSection() {
+  const sec = document.getElementById("extraSection");
+  sec.style.display = (sec.style.display === "none") ? "block" : "none";
+}
+</script>
+</body>
+</html>
